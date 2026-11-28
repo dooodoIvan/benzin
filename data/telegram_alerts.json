@@ -284,7 +284,7 @@
   "state": "stale"
  },
  "d0dbe7|92": {
-  "state": "have",
+  "state": "stale",
   "last_alert": "2026-11-28T15:10:19.145682+03:00"
  },
  "927b44|92": {
