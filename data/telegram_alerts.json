@@ -138,11 +138,11 @@
   "state": "unknown"
  },
  "ae46f5|95": {
-  "state": "stale",
+  "state": "have",
   "last_alert": "2026-11-28T10:40:26.252518+03:00"
  },
  "ae46f5|95+": {
-  "state": "stale",
+  "state": "have",
   "last_alert": "2026-11-27T09:00:26.044408+03:00"
  },
  "da2b7e|95": {
