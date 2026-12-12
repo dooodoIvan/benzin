@@ -138,11 +138,11 @@
   "state": "unknown"
  },
  "ae46f5|95": {
-  "state": "stale",
+  "state": "unknown",
   "last_alert": "2026-12-11T14:10:24.112457+03:00"
  },
  "ae46f5|95+": {
-  "state": "stale",
+  "state": "unknown",
   "last_alert": "2026-12-11T14:10:24.112457+03:00"
  },
  "da2b7e|95": {
@@ -222,7 +222,7 @@
   "last_alert": "2026-11-13T09:51:06.159841+03:00"
  },
  "2c0db4|98": {
-  "state": "stale",
+  "state": "unknown",
   "last_alert": "2026-12-11T13:30:29.386080+03:00"
  },
  "2e9181|95": {
