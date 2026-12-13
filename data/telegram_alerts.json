@@ -159,8 +159,8 @@
   "state": "stale"
  },
  "864e7d|92": {
-  "state": "unknown",
-  "last_alert": "2026-12-11T17:40:11.635643+03:00"
+  "state": "have",
+  "last_alert": "2026-12-13T16:20:26.555842+03:00"
  },
  "864e7d|95": {
   "state": "have",
