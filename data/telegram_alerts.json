@@ -67,7 +67,7 @@
   "state": "unknown"
  },
  "472e11|92": {
-  "state": "have",
+  "state": "stale",
   "last_alert": "2026-12-12T19:00:08.614746+03:00"
  },
  "5c1960|92": {
