@@ -159,7 +159,7 @@
   "state": "stale"
  },
  "864e7d|92": {
-  "state": "have",
+  "state": "stale",
   "last_alert": "2026-12-19T20:20:27.374503+03:00"
  },
  "864e7d|95": {
