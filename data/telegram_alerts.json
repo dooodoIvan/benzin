@@ -138,8 +138,8 @@
   "state": "unknown"
  },
  "ae46f5|95": {
-  "state": "unknown",
-  "last_alert": "2026-12-20T13:10:11.386270+03:00"
+  "state": "have",
+  "last_alert": "2026-12-21T19:10:16.459231+03:00"
  },
  "ae46f5|95+": {
   "state": "unknown",
@@ -163,8 +163,8 @@
   "last_alert": "2026-12-21T07:00:20.964630+03:00"
  },
  "864e7d|95": {
-  "state": "unknown",
-  "last_alert": "2026-12-19T09:20:25.448763+03:00"
+  "state": "have",
+  "last_alert": "2026-12-21T19:10:16.459231+03:00"
  },
  "211c1b|92": {
   "state": "unknown",
