@@ -83,11 +83,11 @@
   "last_alert": "2026-12-22T15:40:29.687691+03:00"
  },
  "7cce85|92": {
-  "state": "have",
+  "state": "stale",
   "last_alert": "2026-12-22T19:00:17.697602+03:00"
  },
  "7cce85|95": {
-  "state": "have",
+  "state": "stale",
   "last_alert": "2026-12-23T08:20:32.216814+03:00"
  },
  "a9ae0c|92": {
@@ -138,11 +138,11 @@
   "state": "unknown"
  },
  "ae46f5|95": {
-  "state": "have",
+  "state": "stale",
   "last_alert": "2026-12-23T08:10:12.057658+03:00"
  },
  "ae46f5|95+": {
-  "state": "have",
+  "state": "stale",
   "last_alert": "2026-12-23T08:10:12.057658+03:00"
  },
  "da2b7e|95": {
