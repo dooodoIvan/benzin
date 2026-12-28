@@ -32,7 +32,7 @@
   "state": "unknown"
  },
  "fbe476|95": {
-  "state": "none",
+  "state": "unknown",
   "last_alert": "2026-12-27T11:16:13.330457+03:00"
  },
  "fbe476|98": {
@@ -83,11 +83,11 @@
   "last_alert": "2026-12-25T08:40:30.705559+03:00"
  },
  "7cce85|92": {
-  "state": "stale",
+  "state": "unknown",
   "last_alert": "2026-12-27T08:50:16.721382+03:00"
  },
  "7cce85|95": {
-  "state": "stale",
+  "state": "unknown",
   "last_alert": "2026-12-27T08:50:16.721382+03:00"
  },
  "a9ae0c|92": {
@@ -103,7 +103,7 @@
   "last_alert": "2026-12-24T07:40:25.811305+03:00"
  },
  "fbe476|92": {
-  "state": "stale",
+  "state": "unknown",
   "last_alert": "2026-12-27T11:16:13.330457+03:00"
  },
  "2876fc|95": {
