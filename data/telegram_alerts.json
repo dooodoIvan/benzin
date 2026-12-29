@@ -32,8 +32,8 @@
   "state": "unknown"
  },
  "fbe476|95": {
-  "state": "unknown",
-  "last_alert": "2026-12-27T11:16:13.330457+03:00"
+  "state": "have",
+  "last_alert": "2026-12-29T11:00:23.259561+03:00"
  },
  "fbe476|98": {
   "state": "unknown",
